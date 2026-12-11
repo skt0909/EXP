@@ -6,7 +6,11 @@ A fantasy football app with a tactical twist: pick a tactic, choose two Bonus Pl
 
 **Live:** [https://ps-app09.duckdns.org](https://ps-app09.duckdns.org) · **User guide:** [User Guide.pdf](frontend/public/docs/User%20Guide.pdf)
 
-<!-- Add a screenshot here: ![Pitchside screenshot](docs/screenshot.png) -->
+
+https://github.com/user-attachments/assets/8a9140a1-eae3-4024-becc-89857ef77328
+
+
+*25-second tour: squad, tactics, transfers and the AI assistant (advice from form tiers, never raw predictions).*
 
 ## What it does
 
